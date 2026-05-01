@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Centro Acadêmico de ADS — UTFPR Pato Branco. Representação estudantil do curso de Análise e Desenvolvimento de Sistemas.">
+  <meta property="og:title" content="CA-ADS | UTFPR Pato Branco">
+  <meta property="og:description" content="Centro Acadêmico de ADS — UTFPR Câmpus Pato Branco">
+  <meta property="og:type" content="website">
+  <title>CA-ADS | UTFPR Pato Branco</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐦‍⬛</text></svg>">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════
+     NAVBAR
+════════════════════════════════════════════ -->
+<nav id="navbar" role="navigation" aria-label="Menu principal">
+  <div class="container">
+
+    <a href="#hero" class="nav-brand" aria-label="CA-ADS Home">
+      <!-- SVG crow logo inline, leve e vetorial -->
+      <svg width="26" height="26" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M52 14c-4-2-9-1-13 2-2 1-3 3-3 5 0 1 0 2 1 3-6 0-11 3-14 8-2 3-3 7-2 10 0 2 1 3 2 5-3-1-5-3-6-6-1-2-1-5 0-7C8 42 4 50 5 57l2 1c1-3 3-5 5-6 1 4 4 7 8 8l1-2c-3-2-5-5-5-8 3 2 7 3 10 2 4-1 7-4 9-8 1-3 1-6 0-9 3-1 6-1 9 0 2 1 4 3 5 5l2-1c-1-3-3-5-6-7 2 0 5 0 7-2 3-2 5-5 5-8 0-4-2-7-5-8z" fill="#c9a84c"/>
+        <circle cx="46" cy="20" r="2" fill="#050507"/>
+      </svg>
+      CA·ADS
+    </a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#eventos">Eventos</a></li>
+      <li><a href="#membros">Membros</a></li>
+      <li><a href="#stack">Stack</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+
+    <div class="nav-socials">
+      <a href="https://instagram.com/seu_ca_ads" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+      </a>
+      <a href="https://wa.me/seugrupowpp" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.124.558 4.118 1.529 5.845L.057 23.476a.5.5 0 0 0 .622.601l5.805-1.524A11.941 11.941 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.946 0-3.764-.537-5.319-1.469l-.382-.223-3.447.905.921-3.36-.245-.394A10 10 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+      </a>
+      <a href="https://github.com/seu_ca_ads" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+      </a>
+    </div>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+  </div>
+</nav>
+
+<!-- ═══════════════════════════════════════════
+     HERO
+════════════════════════════════════════════ -->
+<section id="hero" aria-labelledby="hero-title">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="hero-frame" aria-hidden="true"></div>
+
+  <div class="hero-content">
+    <p class="hero-inst">UTFPR — Câmpus Pato Branco</p>
+    <p class="hero-course">Análise e Desenvolvimento de Sistemas</p>
+
+    <!-- Corvo fixo com anel dourado girando -->
+    <div class="crow-medallion" aria-hidden="true">
+      <div class="crow-disc">
+        <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mascote Corvo">
+          <!-- corpo -->
+          <ellipse cx="60" cy="72" rx="26" ry="20" fill="#1a1a24" stroke="#c9a84c" stroke-width="1.2"/>
+          <!-- cabeça -->
+          <circle cx="60" cy="44" r="16" fill="#1a1a24" stroke="#c9a84c" stroke-width="1.2"/>
+          <!-- bico -->
+          <path d="M60 46 L70 50 L60 53 Z" fill="#c9a84c"/>
+          <!-- olho -->
+          <circle cx="54" cy="41" r="4" fill="#c9a84c" opacity=".9"/>
+          <circle cx="54" cy="41" r="2" fill="#050507"/>
+          <circle cx="53" cy="40" r=".8" fill="#fff" opacity=".6"/>
+          <!-- asa esquerda -->
+          <path d="M34 68 C20 58 18 75 28 80 C35 84 42 80 48 72Z" fill="#1a1a24" stroke="#c9a84c" stroke-width="1"/>
+          <!-- asa direita -->
+          <path d="M86 68 C100 58 102 75 92 80 C85 84 78 80 72 72Z" fill="#1a1a24" stroke="#c9a84c" stroke-width="1"/>
+          <!-- pernas -->
+          <line x1="52" y1="90" x2="48" y2="104" stroke="#c9a84c" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="68" y1="90" x2="72" y2="104" stroke="#c9a84c" stroke-width="1.5" stroke-linecap="round"/>
+          <!-- garras -->
+          <path d="M44 104 L48 104 M48 104 L46 108 M48 104 L50 108" stroke="#c9a84c" stroke-width="1.2" stroke-linecap="round"/>
+          <path d="M68 104 L72 104 M72 104 L70 108 M72 104 L74 108" stroke="#c9a84c" stroke-width="1.2" stroke-linecap="round"/>
+          <!-- plumas detalhe -->
+          <path d="M48 60 C44 64 42 70 44 76" stroke="#c9a84c" stroke-width=".7" opacity=".4"/>
+          <path d="M72 60 C76 64 78 70 76 76" stroke="#c9a84c" stroke-width=".7" opacity=".4"/>
+          <!-- glow interno -->
+          <ellipse cx="60" cy="41" rx="14" ry="13" fill="rgba(201,168,76,0.04)"/>
+        </svg>
+      </div>
+    </div>
+
+    <h1 class="hero-title" id="hero-title">Centro Acadêmico</h1>
+    <p class="hero-sub">ADS · UTFPR · Dark Mode · Since Always</p>
+    <p class="hero-tagline">
+      // <span class="hl">while(alive) { code(); drink(cafe); represent(); }</span>
+    </p>
+
+    <div class="hero-cta">
+      <a href="#eventos" class="btn btn-primary">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        <span>Ver Eventos</span>
+      </a>
+      <a href="https://wa.me/seugrupowpp" target="_blank" rel="noopener" class="btn btn-primary">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a9.98 9.98 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12 0C5.373 0 0 5.373 0 12c0 2.124.558 4.118 1.529 5.845L.057 23.476a.5.5 0 0 0 .622.601l5.805-1.524A11.941 11.941 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.946 0-3.764-.537-5.319-1.469l-.382-.223-3.447.905.921-3.36-.245-.394A10 10 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+        <span>Entrar no Grupo</span>
+      </a>
+      <a href="#sobre" class="btn btn-ghost"><span>Saiba Mais ↓</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker-wrap" aria-hidden="true">
+  <div class="ticker-track">
+    <span class="ticker-item">// ONLY DARK MODE — light mode é bug, não feature</span>
+    <span class="ticker-sep">✦</span>
+    <span class="ticker-item">NullPointerException: minha motivação às 7h da manhã</span>
+    <span class="ticker-sep">✦</span>
+    <span class="ticker-item">SELECT * FROM vontade_de_estudar WHERE dia = 'segunda' — 0 rows returned</span>
+    <span class="ticker-sep">✦</span>
+    <span class="ticker-item">Java: verbose desde sempre. Café? Sempre necessário.</span>
+    <span class="ticker-sep">✦</span>
+    <span class="ticker-item">99 bugs no código, corrige um, 127 bugs no código</span>
+    <span class="ticker-sep">✦</span>
+    <span class="ticker-item">DROP TABLE planos_de_carreira; — commit feito sem WHERE</span>
+    <span class="ticker-sep">✦</span>
+    <span class="ticker-item">git commit -m "arrumei" — mentira</span>
+    <span class="ticker-sep">✦</span>
+    <span class="ticker-item">PostgreSQL: quando o SQL Server cobrou demais</span>
+    <span class="ticker-sep">✦</span>
+    <span class="ticker-item">UTFPR Pato Branco · ADS · Dark Mode Obrigatório</span>
+    <span class="ticker-sep">✦</span>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     SOBRE
+════════════════════════════════════════════ -->
+<section id="sobre" class="section">
+  <div class="container">
+    <div class="section-header fade-up">
+      <span class="section-pre">// about_us.java — UTFPR Pato Branco</span>
+      <h2 class="section-title">Quem Somos</h2>
+      <div class="section-divider"><span>✦</span></div>
+    </div>
+
+    <div class="sobre-grid">
+      <div class="sobre-text fade-up">
+        <p>
+          Somos o <em>Centro Acadêmico de ADS</em> da <em>UTFPR — Câmpus Pato Branco</em>, a voz dos estudantes de Análise e Desenvolvimento de Sistemas. Nosso mascote é o <em>Corvo</em>: inteligente, perspicaz, e sempre observando onde estão os bugs.
+        </p>
+        <p>
+          Representamos e lutamos pelos <em>direitos estudantis</em>, organizamos eventos, semanas acadêmicas, hackathons e tudo que conecta a comunidade ADS. Acreditamos que <em>dark mode</em> não é opção — é modo de vida.
+        </p>
+        <p>
+          Café é combustível. <em>NullPointerException</em> é lição de humildade. E o melhor commit é o que passa na revisão do professor.
+        </p>
+        <div class="sobre-badges">
+          <span class="badge">UTFPR PB</span>
+          <span class="badge">ADS</span>
+          <span class="badge">Dark Mode Only</span>
+          <span class="badge">Est. 2024</span>
+          <span class="badge">Corvo</span>
+        </div>
+        <div style="margin-top:1.4rem;">
+          <a href="#membros" class="btn btn-primary"><span>Conhecer a Equipe →</span></a>
+        </div>
+      </div>
+
+      <div class="terminal fade-up">
+        <div class="terminal-bar">
+          <div class="t-dot r"></div>
+          <div class="t-dot y"></div>
+          <div class="t-dot g"></div>
+          <span class="terminal-filename">CentroAcademico.java</span>
+        </div>
+        <div class="terminal-body">
+          <div class="tc">// Manifesto — CA-ADS UTFPR Pato Branco</div>
+          <div><span class="tk">package</span> br.edu.utfpr.pb.ca_ads;</div>
+          <br>
+          <div><span class="tk">public class</span> <span class="tf">CentroAcademico</span> {</div>
+          <div>&nbsp;&nbsp;<span class="tk">private final</span> <span class="tv">String</span> campus = <span class="ts">"Pato Branco"</span>;</div>
+          <div>&nbsp;&nbsp;<span class="tk">private final</span> <span class="tv">String</span> mascote = <span class="ts">"Corvo 🐦‍⬛"</span>;</div>
+          <div>&nbsp;&nbsp;<span class="tk">private final</span> <span class="tv">boolean</span> darkMode = <span class="tn">true</span>;</div>
+          <div>&nbsp;&nbsp;<span class="tk">private final</span> <span class="tv">int</span> bugs = <span class="tn">Integer.MAX_VALUE</span>;</div>
+          <br>
+          <div>&nbsp;&nbsp;<span class="tk">public void</span> <span class="tf">representar</span>() {</div>
+          <div>&nbsp;&nbsp;&nbsp;&nbsp;<span class="tk">while</span>(faculdade.<span class="tf">existir</span>()) {</div>
+          <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;cafe.<span class="tf">beber</span>();</div>
+          <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;codigo.<span class="tf">escrever</span>();</div>
+          <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;estudante.<span class="tf">defender</span>();</div>
+          <div>&nbsp;&nbsp;&nbsp;&nbsp;}</div>
+          <div>&nbsp;&nbsp;}</div>
+          <div>}</div>
+          <br>
+          <div><span class="tp">$</span> javac CentroAcademico.java</div>
+          <div class="to">✓ BUILD SUCCESS — 0 errors <span class="cursor"></span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     PIADAS
+════════════════════════════════════════════ -->
+<section id="piadas" class="section">
+  <div class="container">
+    <div class="section-header fade-up">
+      <span class="section-pre">// humor.db — SELECT * FROM piadas ORDER BY dark DESC</span>
+      <h2 class="section-title">Grimório das Piadas</h2>
+      <div class="section-divider"><span>💀</span></div>
+    </div>
+
+    <div class="piadas-grid">
+
+      <div class="joke-card fade-up">
+        <div class="joke-lang"><span class="lang-badge ld">☀️ Light Mode</span></div>
+        <p class="joke-setup">// Por que nunca usamos light mode?</p>
+        <p class="joke-punch">Porque programador não tem medo do escuro — tem medo é do <strong>light mode às 3h da manhã</strong>.</p>
+      </div>
+
+      <div class="joke-card fade-up">
+        <div class="joke-lang"><span class="lang-badge lj">☕ Java</span></div>
+        <p class="joke-setup">// Por que Java é como o ex?</p>
+        <p class="joke-punch">Você sabe que é <strong>verboso e chato</strong>, mas todo emprego pede <strong>5 anos de experiência</strong> com ele.</p>
+      </div>
+
+      <div class="joke-card fade-up">
+        <div class="joke-lang"><span class="lang-badge ls">🗄️ SQL</span></div>
+        <p class="joke-setup">-- Como destruir o futuro em uma linha?</p>
+        <p class="joke-punch"><strong>DROP TABLE sonhos;</strong><br><span style="color:var(--clr-fog)">-- esqueceu o WHERE</span></p>
+      </div>
+
+      <div class="joke-card fade-up">
+        <div class="joke-lang"><span class="lang-badge lc">🔧 C</span></div>
+        <p class="joke-setup">// Diferença entre C e Java?</p>
+        <p class="joke-punch">Em C você gerencia <strong>memória manualmente</strong>. Em Java, o <strong>Garbage Collector</strong> faz o que você deveria — igualzinho à sua motivação às 7h.</p>
+      </div>
+
+      <div class="joke-card fade-up">
+        <div class="joke-lang"><span class="lang-badge ls">🐘 PostgreSQL</span></div>
+        <p class="joke-setup">-- Por que migramos pro PostgreSQL?</p>
+        <p class="joke-punch">Porque o <strong>SQL Server</strong> tem preço de <strong>salário de sênior</strong> e a gente ainda tá na faculdade.</p>
+      </div>
+
+      <div class="joke-card fade-up">
+        <div class="joke-lang"><span class="lang-badge ljv">🌐 JavaScript</span></div>
+        <p class="joke-setup">// Por que JS é como o corvo?</p>
+        <p class="joke-punch"><strong>Aparece em todo lugar</strong>, ninguém pediu, mas de algum jeito <strong>funciona</strong>. Às vezes. Se a lua estiver certa.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     EVENTOS  ← ABA PRINCIPAL — EDITE AQUI
+════════════════════════════════════════════ -->
+<section id="eventos" class="section">
+  <div class="container">
+    <div class="section-header fade-up">
+      <span class="section-pre">// calendario.sql — SELECT * FROM eventos WHERE data >= NOW()</span>
+      <h2 class="section-title">Eventos & Rituais</h2>
+      <div class="section-divider"><span>📜</span></div>
+    </div>
+
+    <div class="eventos-layout">
+
+      <!-- Calendário interativo -->
+      <div class="cal-widget fade-up">
+        <div class="cal-header">
+          <button class="cal-nav" id="calPrev" aria-label="Mês anterior">‹</button>
+          <div class="cal-month" id="calMonth">Maio 2026</div>
+          <button class="cal-nav" id="calNext" aria-label="Próximo mês">›</button>
+        </div>
+        <div class="cal-body">
+          <div class="cal-wd">
+            <span>Dom</span><span>Seg</span><span>Ter</span>
+            <span>Qua</span><span>Qui</span><span>Sex</span><span>Sáb</span>
+          </div>
+          <div class="cal-days" id="calDays"></div>
+        </div>
+      </div>
+
+      <!-- ════════════════════════════════════════
+           LISTA DE EVENTOS — EDITE AQUI!
+           Para adicionar evento: copie um bloco
+           <article class="event-card"> e edite.
+           Tags disponíveis:
+             tag-ac = Acadêmico (azul)
+             tag-so = Social (vermelho)
+             tag-tc = Tech (dourado)
+             tag-re = Reunião (verde)
+      ════════════════════════════════════════ -->
+      <div class="events-list">
+
+        <article class="event-card fade-up">
+          <div class="event-date" aria-label="2 de Maio">
+            <div class="event-day">02</div>
+            <div class="event-mon">Mai</div>
+          </div>
+          <div class="event-info">
+            <span class="event-tag tag-tc">🔧 Hackathon</span>
+            <h3 class="event-title">Hackathon das Sombras — 24h de Código</h3>
+            <p class="event-desc">24 horas, café ilimitado, dark mode obrigatório. Equipes de até 4 pessoas. Premiação para o melhor projeto.</p>
+          </div>
+        </article>
+
+        <article class="event-card fade-up">
+          <div class="event-date" aria-label="10 de Maio">
+            <div class="event-day">10</div>
+            <div class="event-mon">Mai</div>
+          </div>
+          <div class="event-info">
+            <span class="event-tag tag-ac">📚 Workshop</span>
+            <h3 class="event-title">Java + Spring Boot para Mortais</h3>
+            <p class="event-desc">APIs REST sem perder a sanidade. Conteúdo: Spring Boot, JPA, PostgreSQL. Traga notebook e muita cafeína.</p>
+          </div>
+        </article>
+
+        <article class="event-card fade-up">
+          <div class="event-date" aria-label="16 de Maio">
+            <div class="event-day">16</div>
+            <div class="event-mon">Mai</div>
+          </div>
+          <div class="event-info">
+            <span class="event-tag tag-so">🎉 Social</span>
+            <h3 class="event-title">Noite de Integração — The Dark Edition</h3>
+            <p class="event-desc">Calouros e veteranos juntos. Traje escuro obrigatório. Ranking dos melhores bugs da semana ao vivo.</p>
+          </div>
+        </article>
+
+        <article class="event-card fade-up">
+          <div class="event-date" aria-label="28 de Maio">
+            <div class="event-day">28</div>
+            <div class="event-mon">Mai</div>
+          </div>
+          <div class="event-info">
+            <span class="event-tag tag-ac">🗄️ Banco de Dados</span>
+            <h3 class="event-title">Semana de BD: SQL Server vs PostgreSQL</h3>
+            <p class="event-desc">Talks, comparativos e aquele debate eterno. Spoiler: vai depender do salário do cliente.</p>
+          </div>
+        </article>
+
+        <article class="event-card fade-up">
+          <div class="event-date" aria-label="4 de Junho">
+            <div class="event-day">04</div>
+            <div class="event-mon">Jun</div>
+          </div>
+          <div class="event-info">
+            <span class="event-tag tag-re">📋 Reunião</span>
+            <h3 class="event-title">Assembleia do CA — Pauta Aberta</h3>
+            <p class="event-desc">Reunião ordinária com apresentação de relatórios e votações. Bloco X, Sala 203 — 19h. Presença recomendada.</p>
+          </div>
+        </article>
+
+      </div><!-- /events-list -->
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     MEMBROS
+════════════════════════════════════════════ -->
+<section id="membros" class="section">
+  <div class="container">
+    <div class="section-header fade-up">
+      <span class="section-pre">// SELECT * FROM membros WHERE cargo IS NOT NULL — UTFPR PB</span>
+      <h2 class="section-title">A Guarda Sombria</h2>
+      <div class="section-divider"><span>✦</span></div>
+    </div>
+
+    <div class="membros-grid">
+
+      <div class="membro-card fade-up">
+        <div class="membro-av">👑</div>
+        <p class="membro-cargo">Presidente</p>
+        <h3 class="membro-nome">Nome do Presidente</h3>
+        <p class="membro-sem">// 5º Semestre · ADS</p>
+        <div class="membro-skills">
+          <span class="skill-pill">Java</span>
+          <span class="skill-pill">React</span>
+          <span class="skill-pill">Git</span>
+        </div>
+      </div>
+
+      <div class="membro-card fade-up">
+        <div class="membro-av">🗡️</div>
+        <p class="membro-cargo">Vice-Presidente</p>
+        <h3 class="membro-nome">Nome do Vice</h3>
+        <p class="membro-sem">// 4º Semestre · ADS</p>
+        <div class="membro-skills">
+          <span class="skill-pill">Python</span>
+          <span class="skill-pill">SQL</span>
+          <span class="skill-pill">Linux</span>
+        </div>
+      </div>
+
+      <div class="membro-card fade-up">
+        <div class="membro-av">💰</div>
+        <p class="membro-cargo">Tesoureiro</p>
+        <h3 class="membro-nome">Nome do Tesoureiro</h3>
+        <p class="membro-sem">// 3º Semestre · ADS</p>
+        <div class="membro-skills">
+          <span class="skill-pill">Excel</span>
+          <span class="skill-pill">C</span>
+          <span class="skill-pill">Café</span>
+        </div>
+      </div>
+
+      <div class="membro-card fade-up">
+        <div class="membro-av">📜</div>
+        <p class="membro-cargo">Secretário(a)</p>
+        <h3 class="membro-nome">Nome do Secretário</h3>
+        <p class="membro-sem">// 4º Semestre · ADS</p>
+        <div class="membro-skills">
+          <span class="skill-pill">Docs</span>
+          <span class="skill-pill">HTML</span>
+          <span class="skill-pill">CSS</span>
+        </div>
+      </div>
+
+      <div class="membro-card fade-up">
+        <div class="membro-av">📣</div>
+        <p class="membro-cargo">Dir. de Comunicação</p>
+        <h3 class="membro-nome">Nome do Dir. Comm.</h3>
+        <p class="membro-sem">// 2º Semestre · ADS</p>
+        <div class="membro-skills">
+          <span class="skill-pill">Design</span>
+          <span class="skill-pill">Social</span>
+          <span class="skill-pill">Canva</span>
+        </div>
+      </div>
+
+      <div class="membro-card fade-up">
+        <div class="membro-av">🎉</div>
+        <p class="membro-cargo">Dir. de Eventos</p>
+        <h3 class="membro-nome">Nome do Dir. Eventos</h3>
+        <p class="membro-sem">// 3º Semestre · ADS</p>
+        <div class="membro-skills">
+          <span class="skill-pill">Node.js</span>
+          <span class="skill-pill">MongoDB</span>
+          <span class="skill-pill">Logística</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     TECH STACK
+════════════════════════════════════════════ -->
+<section id="stack" class="section">
+  <div class="container">
+    <div class="section-header fade-up">
+      <span class="section-pre">// import techstack.* — grade curricular + extras</span>
+      <h2 class="section-title">Nossas Armas</h2>
+      <div class="section-divider"><span>⚔️</span></div>
+    </div>
+
+    <div class="stack-grid">
+      <div class="stack-card fade-up">
+        <span class="stack-icon">☕</span>
+        <div class="stack-name" style="color:var(--clr-java)">Java</div>
+        <div class="stack-desc">// verbose e glorioso</div>
+      </div>
+      <div class="stack-card fade-up">
+        <span class="stack-icon">🔧</span>
+        <div class="stack-name" style="color:var(--clr-c)">C / C++</div>
+        <div class="stack-desc">// gerenciar memória é arte</div>
+      </div>
+      <div class="stack-card fade-up">
+        <span class="stack-icon">🐘</span>
+        <div class="stack-name" style="color:var(--clr-pg)">PostgreSQL</div>
+        <div class="stack-desc">// SELECT free FROM costs</div>
+      </div>
+      <div class="stack-card fade-up">
+        <span class="stack-icon">🗄️</span>
+        <div class="stack-name" style="color:#aaa">SQL Server</div>
+        <div class="stack-desc">// quando o cliente paga</div>
+      </div>
+      <div class="stack-card fade-up">
+        <span class="stack-icon">🌐</span>
+        <div class="stack-name" style="color:#f7df1e">JavaScript</div>
+        <div class="stack-desc">// undefined é um estado</div>
+      </div>
+      <div class="stack-card fade-up">
+        <span class="stack-icon">🐍</span>
+        <div class="stack-name" style="color:#3572A5">Python</div>
+        <div class="stack-desc">// indentação ou morte</div>
+      </div>
+      <div class="stack-card fade-up">
+        <span class="stack-icon">🐙</span>
+        <div class="stack-name" style="color:#f05032">Git</div>
+        <div class="stack-desc">// force push em prod</div>
+      </div>
+      <div class="stack-card fade-up">
+        <span class="stack-icon">🐧</span>
+        <div class="stack-name" style="color:#FCC624">Linux</div>
+        <div class="stack-desc">// btw, we use arch</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     CONTATO
+════════════════════════════════════════════ -->
+<section id="contato" class="section">
+  <div class="container">
+    <div class="section-header fade-up">
+      <span class="section-pre">// contato.config — nos encontre nas sombras digitais</span>
+      <h2 class="section-title">Canais & Manuscritos</h2>
+      <div class="section-divider"><span>🔗</span></div>
+    </div>
+
+    <div class="contato-grid">
+
+      <a href="https://instagram.com/seu_ca_ads" target="_blank" rel="noopener" class="contato-card fade-up">
+        <div class="contato-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+        </div>
+        <div class="contato-name">Instagram</div>
+        <div class="contato-handle">@ca_ads_utfpr</div>
+      </a>
+
+      <a href="https://wa.me/seugrupowpp" target="_blank" rel="noopener" class="contato-card fade-up">
+        <div class="contato-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a9.98 9.98 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12 0C5.373 0 0 5.373 0 12c0 2.124.558 4.118 1.529 5.845L.057 23.476a.5.5 0 0 0 .622.601l5.805-1.524A11.941 11.941 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.946 0-3.764-.537-5.319-1.469l-.382-.223-3.447.905.921-3.36-.245-.394A10 10 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+        </div>
+        <div class="contato-name">WhatsApp</div>
+        <div class="contato-handle">Comunidade CA-ADS</div>
+      </a>
+
+      <a href="https://github.com/seu_ca_ads" target="_blank" rel="noopener" class="contato-card fade-up">
+        <div class="contato-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+        </div>
+        <div class="contato-name">GitHub</div>
+        <div class="contato-handle">github.com/ca-ads-utfpr</div>
+      </a>
+
+      <a href="mailto:ca.ads@utfpr.edu.br" class="contato-card fade-up">
+        <div class="contato-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="2,4 12,13 22,4"/></svg>
+        </div>
+        <div class="contato-name">E-mail</div>
+        <div class="contato-handle">ca.ads@utfpr.edu.br</div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     FOOTER
+════════════════════════════════════════════ -->
+<footer>
+  <h2 class="footer-title">Centro Acadêmico ADS</h2>
+  <p class="footer-inst">UTFPR — Câmpus Pato Branco · Paraná · Brasil</p>
+  <p class="footer-tagline">// never(lightMode); always(darkMode); forever(code());</p>
+
+  <nav class="footer-nav" aria-label="Links do rodapé">
+    <a href="#sobre">Sobre</a>
+    <a href="#eventos">Eventos</a>
+    <a href="#membros">Membros</a>
+    <a href="#stack">Stack</a>
+    <a href="#contato">Contato</a>
+    <a href="https://instagram.com/seu_ca_ads" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://wa.me/seugrupowpp" target="_blank" rel="noopener">WhatsApp</a>
+  </nav>
+
+  <p class="footer-copy">
+    © 2026 CA-ADS · UTFPR Pato Branco · Feito com <span class="heart">♥</span> e muito café · Dark Mode Only
+    <br>
+    <em style="font-size:.58rem;color:rgba(74,74,90,.3)">// No light mode was harmed in the making of this website</em>
+  </p>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
